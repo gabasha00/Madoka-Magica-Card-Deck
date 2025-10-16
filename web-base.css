@@ -1,0 +1,24 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  text-align: center;
+  background-color: #fcf0f0;
+}
+
+.title-header {
+    font-size: 50px;
+    background-color: pink;
+    border-radius: 30px;
+    position: relative;
+    margin: 0 auto;
+    width: 1000px;
+    margin-bottom: px;
+}
+
+.title-header:hover {
+    transition: transform .2s;
+    transform: scale(1.1);
+
+}

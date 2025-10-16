@@ -1,0 +1,67 @@
+.card{
+    background-color: transparent;
+    width: 250px;
+    height: 350px;
+    border-radius: 20px;
+    perspective: 1000px;
+}
+
+.card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  border-radius: 20px; 
+}
+
+.card_deck {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 40px; 
+  justify-items: center;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.card:hover .card-inner{
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden; /* Safari */
+    backface-visibility: hidden;
+}
+
+/* Fallback style if image does not load */
+.card-front {
+    background-color: #fffdeb;
+    width: 250px;
+    height: 350px;
+    border-radius: 20px;
+    perspective: 1000px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.card-back {
+    background-color: #fffdeb;
+    width: 250px;
+    height: 350px;
+    border-radius: 20px;
+    perspective: 1000px;
+    transform: rotateY(180deg);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
